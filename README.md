@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/Arxareon/add-ps1-to-launch-config/refs/heads/main/assets/logo.png" alt="Logo" width="35" height="35" align="top"> Add PS1 to Launch Configuration
-[![GitHub Sponsor](https://img.shields.io/static/v1?label=GitHub&nbsp;Sponsor&message=%E2%9D%A4&color=DB61A2&style=flat&logo=GitHub)](https://github.com/sponsors/Arxareon)
-[![Revolut Donation](https://img.shields.io/static/v1?label=Revolut&nbsp;Donation&message=%E2%9D%A4&color=6FA0FF&style=flat&logo=Revolut)](https://revolut.me/arxareon)
-[![PayPal Donation](https://img.shields.io/static/v1?label=PayPal&nbsp;Donation&message=%E2%9D%A4&&color=FFC43A&style=flat&logo=PayPal)](https://paypal.me/Arxareon)
+[![GitHub Sponsor](https://img.shields.io/static/v1?label=GitHub&message=Sponsor&nbsp;%E2%9D%A4&color=DB61A2&style=flat&logo=GitHub)](https://github.com/sponsors/Arxareon)
+[![Revolut Donation](https://img.shields.io/static/v1?label=Revolut&message=Donate&nbsp;%E2%9D%A4&color=6FA0FF&style=flat&logo=Revolut)](https://revolut.me/arxareon)
+[![PayPal Donation](https://img.shields.io/static/v1?label=PayPal&message=Donate&nbsp;%E2%9D%A4&&color=FFC43A&style=flat&logo=PayPal)](https://paypal.me/Arxareon)
 
 A simple utility to add an entry for a PowerShell script to Launch Configuration via its right‑click menu.
 
